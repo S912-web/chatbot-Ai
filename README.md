@@ -39,19 +39,5 @@ Usage
 Access the application in your browser: http://localhost:3000 (or the deployed URL).
 Interact with the chatbot and explore its capabilities.
 
-YouTube Video
-Check out the full video tutorial on building this project: Building a Gemini AI Chatbot with MERN Stack | Complete Guide
-Link:https://www.youtube.com/watch?v=NQyoiNWRPgs
-Fiverr
-For freelance services and more: https://www.fiverr.com/rehmanmusharaf
-
-Upwork
-For more professional work: https://www.upwork.com/freelancers/~01d1c419c4e17eff8e
-
-Contributing
-Feel free to open issues or submit pull requests. Contributions are always welcome!
-
-Contact
-For any questions or feedback, you can reach me at [muhammadrehmanmusharafali@gmail.com].
 
 # Ai-ChatBoat
